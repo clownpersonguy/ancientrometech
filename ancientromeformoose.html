@@ -1,0 +1,197 @@
+export default function AncientRomeWebsite() {
+  return (
+    <div className="min-h-screen bg-stone-100 text-stone-900 font-serif">
+      {/* Hero */}
+      <section
+        className="relative h-[90vh] flex items-center justify-center text-center px-6 overflow-hidden"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=1600&auto=format&fit=crop')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-black/55" />
+
+        <div className="relative z-10 max-w-4xl text-white">
+          <h1 className="text-6xl md:text-7xl font-bold tracking-wide mb-6 drop-shadow-lg">
+            Ancient Rome
+          </h1>
+          <p className="text-2xl md:text-3xl italic mb-6 text-stone-200">
+            Aqueducts & Catapults
+          </p>
+          <p className="text-lg md:text-xl leading-relaxed max-w-3xl mx-auto text-stone-100">
+            Discover how Roman engineers mastered water systems and siege
+            warfare with incredible technology that shaped history.
+          </p>
+        </div>
+      </section>
+
+      {/* Intro */}
+      <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 className="text-4xl font-bold mb-6">Masters of Engineering</h2>
+          <p className="text-lg leading-relaxed mb-4">
+            Ancient Rome became one of the most powerful civilizations partly
+            because of its advanced engineering. Roman builders designed
+            structures that could transport water across mountains and valleys,
+            while Roman armies used powerful siege weapons to attack enemy
+            fortifications.
+          </p>
+          <p className="text-lg leading-relaxed">
+            Two of the greatest examples of Roman technology were aqueducts and
+            catapults. These inventions showed Roman skill in mathematics,
+            architecture, and military strategy.
+          </p>
+        </div>
+
+        <img
+          src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=1200&auto=format&fit=crop"
+          alt="Roman ruins"
+          className="rounded-3xl shadow-2xl object-cover h-full min-h-[350px]"
+        />
+      </section>
+
+      {/* Aqueducts */}
+      <section className="bg-stone-200 py-20 px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <h2 className="text-5xl font-bold mb-4">Roman Aqueducts</h2>
+            <p className="text-xl text-stone-700 max-w-3xl mx-auto">
+              Massive water systems that carried fresh water into Roman cities.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <img
+              src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1200&auto=format&fit=crop"
+              alt="Roman aqueduct"
+              className="rounded-3xl shadow-xl"
+            />
+
+            <div className="space-y-6 text-lg leading-relaxed">
+              <p>
+                Aqueducts transported water using gravity. Roman engineers built
+                long channels with a slight downward slope so water could flow
+                naturally from rivers or springs into cities.
+              </p>
+
+              <p>
+                These systems supplied water for drinking, baths, fountains, and
+                farms. Some aqueducts stretched for dozens of kilometers and
+                crossed valleys using huge stone arches.
+              </p>
+
+              <div className="grid sm:grid-cols-3 gap-4 mt-6">
+                <div className="bg-white p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">11</h3>
+                  <p>Aqueducts supplied the city of Rome.</p>
+                </div>
+
+                <div className="bg-white p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">500 km</h3>
+                  <p>Total water channels around Rome.</p>
+                </div>
+
+                <div className="bg-white p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">Gravity</h3>
+                  <p>Main force used to move water.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Catapults */}
+      <section className="py-20 px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <h2 className="text-5xl font-bold mb-4">Roman Catapults</h2>
+            <p className="text-xl text-stone-700 max-w-3xl mx-auto">
+              Powerful siege machines used by Roman armies during warfare.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div className="space-y-6 text-lg leading-relaxed order-2 lg:order-1">
+              <p>
+                Roman catapults launched stones, arrows, or burning projectiles
+                at enemy walls and soldiers. They helped Roman armies during
+                sieges by damaging defenses from a distance.
+              </p>
+
+              <p>
+                Different catapults used twisted ropes or tension to store
+                energy. When released, the force launched projectiles with great
+                speed and power.
+              </p>
+
+              <div className="grid sm:grid-cols-3 gap-4 mt-6">
+                <div className="bg-stone-200 p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">Sieges</h3>
+                  <p>Used to attack enemy forts and cities.</p>
+                </div>
+
+                <div className="bg-stone-200 p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">Tension</h3>
+                  <p>Stored energy for launching projectiles.</p>
+                </div>
+
+                <div className="bg-stone-200 p-5 rounded-2xl shadow-md">
+                  <h3 className="font-bold text-2xl mb-2">Range</h3>
+                  <p>Could fire over long battlefield distances.</p>
+                </div>
+              </div>
+            </div>
+
+            <img
+              src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+              alt="Ancient battlefield"
+              className="rounded-3xl shadow-xl order-1 lg:order-2"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Comparison */}
+      <section className="bg-stone-900 text-white py-20 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-5xl font-bold text-center mb-14">
+            Engineering vs Warfare
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-stone-800 p-8 rounded-3xl shadow-xl border border-stone-700">
+              <h3 className="text-3xl font-bold mb-5">Aqueducts</h3>
+              <ul className="space-y-3 text-lg list-disc list-inside text-stone-200">
+                <li>Delivered clean water</li>
+                <li>Improved public health</li>
+                <li>Used arches and gravity</li>
+                <li>Supported large cities</li>
+              </ul>
+            </div>
+
+            <div className="bg-stone-800 p-8 rounded-3xl shadow-xl border border-stone-700">
+              <h3 className="text-3xl font-bold mb-5">Catapults</h3>
+              <ul className="space-y-3 text-lg list-disc list-inside text-stone-200">
+                <li>Used during military battles</li>
+                <li>Destroyed walls and defenses</li>
+                <li>Launched heavy projectiles</li>
+                <li>Helped Rome expand territory</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-stone-400 text-center py-8 px-6">
+        <p className="text-lg">
+          Ancient Roman engineering changed history through innovation,
+          strategy, and design.
+        </p>
+      </footer>
+    </div>
+  );
+}
